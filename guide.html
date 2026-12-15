@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/framework7@6.0.2/framework7-bundle.min.css">
     <script src="https://cdn.jsdelivr.net/npm/framework7@6.0.2/framework7-bundle.min.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    
 
     <style>
         @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
@@ -26,6 +25,7 @@
             line-height: 1.5;
             color: var(--color);
             caret-color: transparent;
+            cursor: default;
         }
 
         @media print {
@@ -39,56 +39,58 @@
         }
 
         :root {
-    --red--primary_color: #ebecf0;
-    --secondary_color: #bb2649;
-    --header_color: var(--secondary_color);
-    --alt_color: #d6dee6;
-    --card_color: #ebecf0;
-    --title_color: white;
-    --card_header: var(--header_color);
-    --menu_color: var(--primary_color);
-    --f7-dialog-button-text-color: var(--secondary_color);
-    --f7-label-focused-text-color: black;
-    --f7-theme-color: var(--primary_color);
-    --end-timeline: 167px;
-    --f7-checkbox-active-color: var(--secondary_color);
-    --f7-radio-active-color: var(--secondary_color);
-    --f7-list-bg-color: var(--card_color);
-    --f7-list-margin-vertical: 0;
-    --f7-popover-width: fit-content;
-    --f7-sheet-bg-color: var(--card_color);
-    --box-shadow: 10px 10px 20px #d8d9dd, -10px -10px 20px #feffff;
-    --f7-sortable-handler-color: var(--secondary_color);
-    --f7-tabbar-link-active-color: var(--secondary_color);
-    --tab-link-highlight: var(--secondary_color);
-    --f7-tabbar-link-active-border-color: var(--secondary_color);
-    --color-lighten: color-mix(in srgb, var(--secondary_color) 40%, white);
-    --color-darken: color-mix(in srgb, var(--secondary_color) 60%, black);
-    --f7-page-bg-color: #e8e8f1;
-    --f7-list-chevron-icon-color: var(--secondary_color);
-    --f7-text-editor-text-color: black;
-    --nav-buttons: black;
-    --tab-color: grey;
-    --top-fader: #c4c4ca;
-    --color: black;
-    --highlight: var(--secondary_color);
+            --red--primary_color: #ebecf0;
+            --secondary_color: #bb2649;
+            --header_color: var(--secondary_color);
+            --alt_color: #d6dee6;
+            --card_color: #ebecf0;
+            --title_color: white;
+            --card_header: var(--header_color);
+            --menu_color: var(--primary_color);
+            --f7-dialog-button-text-color: var(--secondary_color);
+            --f7-label-focused-text-color: black;
+            --f7-theme-color: var(--primary_color);
+            --end-timeline: 167px;
+            --f7-checkbox-active-color: var(--secondary_color);
+            --f7-radio-active-color: var(--secondary_color);
+            --f7-list-bg-color: var(--card_color);
+            --f7-list-margin-vertical: 0;
+            --f7-popover-width: fit-content;
+            --f7-sheet-bg-color: var(--card_color);
+            --box-shadow: 10px 10px 20px #d8d9dd, -10px -10px 20px #feffff;
+            --f7-sortable-handler-color: var(--secondary_color);
+            --f7-tabbar-link-active-color: var(--secondary_color);
+            --tab-link-highlight: var(--secondary_color);
+            --f7-tabbar-link-active-border-color: var(--secondary_color);
+            --color-lighten: color-mix(in srgb, var(--secondary_color) 40%, white);
+            --color-darken: color-mix(in srgb, var(--secondary_color) 60%, black);
+            --f7-page-bg-color: #e8e8f1;
+            --f7-list-chevron-icon-color: var(--secondary_color);
+            --f7-text-editor-text-color: black;
+            --nav-buttons: black;
+            --tab-color: grey;
+            --top-fader: #c4c4ca;
+            --color: black;
+            --highlight: var(--secondary_color);
 
-    --bg: #e8e8f1;
-    --muted: #6b7280;
-    --card: #f8fafb;
-    --accent: #bb2649;
-    --glass: rgba(15, 23, 42, 0.03);
-    --radius: 14px;
-    --maxw: 860px;
-    --shadow: 0 8px 30px rgba(12, 18, 30, 0.06);
-    --radius-sm: 10px;
+            --bg: #e8e8f1;
+            --muted: #6b7280;
+            --card: #f8fafb;
+            --accent: #bb2649;
+            --glass: rgba(15, 23, 42, 0.03);
+            --radius: 14px;
+            --maxw: 860px;
+            --shadow: 0 8px 30px rgba(12, 18, 30, 0.06);
+            --radius-sm: 10px;
 
-    --primary-color: #bb2649;
-      --bg-color: #e8e8f1;
-      --text-main: #1e293b;
-      --input-border: #cbd5e1;
+            --primary-color: #bb2649;
+            --bg-color: #e8e8f1;
+            --text-main: #1e293b;
+            --input-border: #cbd5e1;
 
-} .not-export {
+        }
+
+        .not-export {
             display: none;
         }
 
@@ -225,6 +227,7 @@
         li {
             margin-bottom: 6px;
         }
+
         ol {
             margin: 0 16px;
             padding: 0;
@@ -452,19 +455,8 @@
         }
 
 
-        input[type="checkbox"]~label {
-            height: 100%;
-            display: block;
-            border-radius: 10px;
-            padding: 0.5rem 2rem 0.5rem 1rem;
-            margin-bottom: 1rem;
-            text-align: left;
-            position: relative;
-            -webkit-user-select: none;
-            -moz-user-select: none;
-            -ms-user-select: none;
-            user-select: none;
-        }
+
+
 
         input[type="checkbox"] {
             display: none;
@@ -591,22 +583,6 @@
 
         .accordion-item a {
             pointer-events: all;
-        }
-
-        input[type="checkbox"]~label,
-        input[type="radio"]~label {
-            height: 100%;
-            display: block;
-            background: rgba(210, 210, 210, 0.4);
-            border-radius: 10px;
-            padding: 0.5rem 2rem 0.5rem 1rem;
-            margin-bottom: 1rem;
-            text-align: left;
-            position: relative;
-            -webkit-user-select: none;
-            -moz-user-select: none;
-            -ms-user-select: none;
-            user-select: none;
         }
 
         .checkbox-wrapper-55 input[type="checkbox"] {
@@ -766,6 +742,7 @@
             column-rule: 1px solid lightgrey;
         }
 
+
         .newspaper_2 ul {
             margin: 0;
         }
@@ -819,7 +796,7 @@
             counter-increment: step-counter;
         }
 
-        
+
 
         .alt-number-list li strong {
             color: var(--secondary_color);
@@ -1477,6 +1454,7 @@
             height: 18px;
             display: inline-block;
         }
+
         .moduleInactive {
             color: var(--secondary_color) !important;
             pointer-events: none;
@@ -1487,7 +1465,7 @@
             position: relative;
             padding: 0.25rem;
             border-radius: 50px;
-            background: rgba(255, 255, 255, 0.3);
+            background: rgba(0, 0, 0, 0.1);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             z-index: 4000;
@@ -1606,6 +1584,7 @@
             animation-duration: 0.5s;
             animation-timing-function: ease-in-out;
         }
+
 
         html.fade::view-transition-old(root) {
             animation-name: fade-out;
@@ -1758,6 +1737,215 @@
         .onlyNotPDF {
             display: block;
         }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(200px, 1fr));
+            grid-template-rows: auto 1fr;
+            column-gap: 0rem;
+        }
+
+        details {
+            display: grid;
+            grid-column: 1 / -1;
+            grid-row: 1 / span 2;
+            grid-template-columns: subgrid;
+            grid-template-rows: subgrid;
+        }
+
+        summary {
+            grid-column: var(--n) / span 1;
+            grid-row: 1;
+            display: grid;
+            cursor: pointer;
+            z-index: 1;
+            width: 200px;
+            height: 34px;
+            border: 0;
+            background: var(--bg);
+            color: black;
+            font-size: 16px;
+        }
+
+        details[open] :is(summary, .summary) {
+            color: var(--secondary_color);
+            border-bottom: 1px solid var(--secondary_color);
+        }
+
+        details::details-content {
+            grid-row: 2;
+            grid-column: 1 / -1;
+            /*padding: 1rem;*/
+            border-top: 1px solid lightgray;
+        }
+
+        details:not([open])::details-content {
+            display: none;
+        }
+
+        @media screen and (width < 40em) {
+            .grid {
+                grid-template-columns: repeat(3, minmax(100px, 1fr));
+                column-gap: .5rem;
+            }
+
+            summary,
+            details::details-content {
+                padding: .5rem;
+            }
+        }
+
+        .about-single {
+            position: relative;
+            width: 150px;
+            font-size: 14px;
+            font-weight: 500;
+            border-radius: 20px;
+            color: var(--header_color);
+            text-transform: uppercase;
+            background-color: #d6dee6;
+            text-align: center;
+            vertical-align: middle;
+            padding: 12px;
+        }
+
+        .about-top {
+            position: relative;
+            width: 150px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--header_color);
+            text-transform: uppercase;
+            background-color: #d6dee6;
+            text-align: center;
+            vertical-align: middle;
+            padding: 12px;
+            border-bottom: 1px solid var(--card_color);
+            border-radius: 20px 20px 0 0;
+        }
+
+        .about-middle {
+            position: relative;
+            width: 150px;
+            font-size: 14px;
+            font-weight: 500;
+            color: black;
+            text-transform: uppercase;
+            background-color: #d6dee6;
+            text-align: center;
+            vertical-align: middle;
+            padding: 12px;
+            border-bottom: 1px solid var(--card_color);
+            border-radius: 0;
+        }
+
+        .about-bottom {
+            position: relative;
+            width: 150px;
+            font-size: 14px;
+            font-weight: 500;
+            color: black;
+            text-transform: uppercase;
+            background-color: #d6dee6;
+            text-align: center;
+            vertical-align: middle;
+            padding: 12px;
+            border-bottom: 1px solid var(--card_color);
+            border-radius: 0 0 20px 20px;
+        }
+
+        table,
+        th,
+        td {
+            border: none !important;
+            background: transparent;
+            color: inherit;
+            font-family: inherit !important;
+            font-size: inherit;
+            padding: 0;
+            margin: 0 auto;
+            text-align: left;
+            border-collapse: collapse !important;
+            border-spacing: 0 !important;
+            vertical-align: top;
+        }
+
+        .timeline-item-divider {
+            background: var(--secondary_color) !important;
+            margin-top: 16px;
+        }
+
+        .timeline-item-inner {
+            background: white !important;
+            box-sizing: border-box;
+            border-radius: 7px;
+            padding: 8px 16px;
+            box-shadow: 0px 1px 2px rgb(0 0 0 / 15%);
+        }
+
+        .timelinea {
+            margin: 0 auto;
+            max-width: 750px;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 0.5fr 3px 1.5fr 10px;
+            font-family: "Fira Sans", sans-serif;
+            color: var(--text-main);
+        }
+
+        .timelinea__component {
+            margin: 0 20px 20px 20px;
+        }
+
+        .timelinea__component--bg {
+            padding: 8px 16px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .timelinea__component--bottom {
+            margin-bottom: 0;
+            width: 0px;
+            padding: 0;
+        }
+
+        .timelinea__middle {
+            position: relative;
+            background: var(--secondary_color);
+        }
+
+        .timelinea__point {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 15px;
+            height: 15px;
+            background: var(--secondary_color);
+            border-radius: 50%;
+        }
+
+        .timelinea__point--bottom {
+            top: initial;
+            bottom: 0;
+        }
+
+        .timelinea__date--right {
+            text-align: right;
+        }
+
+        .timelinea__title {
+            margin: 0;
+            font-size: 16px;
+            font-weight: bold;
+            line-height: 1.5;
+            text-align: left;
+        }
+
+        .timelinea__paragraph {
+            line-height: 1.5;
+            margin: 0;
+        }
     </style>
 </head>
 
@@ -1767,7 +1955,16 @@
         <div class="view view-main">
             <div class="newcontainer" style="display: flex;">
                 <div class="newtabs">
-                    <a href="#" class="newtab tab764058" id="page764058" onclick="moveGlider(764058, 1);" style="color:var(--secondary_color)">Introduction</a><a href="#" class="newtab tab812118" id="page812118" onclick="moveGlider(812118, 2);" style="color:var(--tab-color);">Quick Start</a><span class="newglider"></span>
+                    <a href="#" class="newtab tab764058" id="page764058" onclick="moveGlider(764058, 1);"
+                        style="color:var(--secondary_color)">Introduction</a>
+                    <a href="#" class="newtab tab812118" id="page812118" onclick="moveGlider(812118, 2);"
+                        style="color:var(--tab-color);">Quick Start</a>
+                    <a href="#" class="newtab tab642554" id="page642554" onclick="moveGlider(642554, 3);"
+                        style="color:var(--tab-color);">Modules</a>
+                    <a href="#" class="newtab tab328691" id="page328691" onclick="moveGlider(328691, 4);"
+                        style="color:var(--tab-color)">Layout</a>
+                    <a href="#" class="newtab tab742931" id="page742931" onclick="moveGlider(742931, 5);" style="color:var(--tab-color);">Presentations</a>
+                    <span class="newglider"></span>
                 </div>
             </div>
             <div
@@ -1787,9 +1984,10 @@
                 <i class="bi bimenu  bi-info-circle" style="font-size: 22px;margin:0;"></i>
             </button>
 
-            <a class="play-btn link popup-close" id="close" style="top:32px;right:16px;position:absolute;font-size: 22px;z-index:1000;color:black;">
+            <!--a class="play-btn link popup-close" id="close"
+                style="top:32px;right:16px;position:absolute;font-size: 22px;z-index:1000;color:black;">
                 <i class="bi bimenu bi-x-circle" style="font-size: 22px;margin:0;"></i>
-            </a>
+            </a-->
 
             <div id="showButtonId" class="dialog"
                 style="display: none;flex-direction: column;width: 480px;height: fit-content;margin:auto;opacity: 1;text-align: left;left: calc(50% - 240px);font-size: 16px !important;">
@@ -1797,9 +1995,13 @@
                     Copyright and
                     Licencing</div>
                 <div style="padding: 0 18px 12px;">
-                    <div style="padding-top: 8px;font-size: 14px;">Guide to Open Learning Creator by Contemporary Learning Hub PTY Ltd (2022) updated from <a href="https://contemporary-learning.documentationai.com/"  target="_blank" class="external">documentation.ai</a>. This  is licensed  under a <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank"
-                            class="external">Creative Commons Attribution</a> <span class="cc"></span><span
-                            class="by"></span> 4.0 International Licence. The style was adapted to the Contemporary
+                    <div style="padding-top: 8px;font-size: 14px;">Guide to Open Learning Creator by Contemporary
+                        Learning Hub PTY Ltd (2022) updated from <a
+                            href="https://contemporary-learning.documentationai.com/" target="_blank"
+                            class="external">documentation.ai</a>. This is licensed under a <a
+                            href="http://creativecommons.org/licenses/by/4.0/" target="_blank" class="external">Creative
+                            Commons Attribution</a> <span class="cc"></span><span class="by"></span> 4.0 International
+                        Licence. The style was adapted to the Contemporary
                         Learning Design website style and minor chages were made. <br><br>This means you are free to
                         share (copy and redistribute the material in any medium or format) and adapt it (remix,
                         transform, and build upon the material) for any purpose as long as you give appropriate credit,
@@ -1822,8 +2024,6 @@
                     </ul>
                 </div>
             </div>
-
-
             <div classs="page-content"
                 style="position: fixed; z-index: 1; top: 0; width: 100%;height: 100%;background-color: var(--f7-page-bg-color);">
 
@@ -1832,40 +2032,808 @@
                     <div id="allwidgetscc" class="list-group col" style="overflow: hidden;padding-top:160px;">
                         <div id="appPages"
                             style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0; ">
-                            <section id="apage764058" class="apage aactive" data-maodule="764058"><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="631202"><div class="content" >Discover the Open Learning Creator platform, a SaaS tool for creating and managing interactive educational content and documentation spaces</div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="399862"><div class="content" ><h2 class>Overview</h2>Contemporary Open Learning Creator is a powerful SaaS platform designed for educators and organisations to create, manage, and deliver interactive educational content. You can build multi-page courses, design engaging assessments like MCQs and true/false questions, and organise documentation spaces efficiently. The platform emphasises transformative pedagogy, shifting from traditional didactic methods to technology-mediated, authentic student learning experiences.<div><br></div><div>With tools for uploading HTML presentations, Keynote zips, and rich text editing (bold, italic, lists, alignments), you streamline content creation. Access your dashboard at https://app.contemporarylearninghub.co.za/creator.html to get started.</div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;"><div class="593325"><div class="content" >
-    <div class="caption" style="text-align:center; border-bottom: 1px solid lightgrey;margin-bottom: 0.5em;" >Key features</div><div id="newsprint-593325" class="newspaper_3"><i class="bi bi-book" style="color: var(--secondary_color);font-size: 24px;"></i>
-    <p style="font-size:16px;"><b class>Interactive Course Builder</b></p><p class>Create multi-page courses with components like MCQ editors, true/false questions, and external links. Supports rich formatting and alignment options.</p><i class="bi bi-upload" style="color: var(--secondary_color);font-size: 24px;"></i><p style="font-size:16px;"><b class>Content Uploads</b></p><p>Easily upload HTML files, Mac Keynote ZIPs, or presentations. Convert them into interactive modules seamlessly.</p><p class><br></p><i class="bi bi-lightning-charge" style="color: var(--secondary_color);font-size: 24px;"></i><p style="font-size:16px;"><b class>Transformative Tools</b></p><p>Leverage pedagogy-focused features for authentic learning, including statement builders and visual editors.</p><p class><br></p></div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="549164"><div class="content" ><h2 class>For Educators and Learners</h2><div class><p style="border-bottom: 1px solid lightgrey;"><button style="width: 120px; height: 34px; border: 0;background: var(--bg);color: var(--secondary_color);border-bottom: 1px solid;font-size: 16px;"><i class="bi bi-people"></i>&nbsp;&nbsp;Educators</button><button style="width: 120px;height: 34px;border: 0;background: var(--bg);color: black;font-size: 16px;" class><i class="bi bi-mortarboard"></i>&nbsp;&nbsp;Learners</button></p></div><div class>Transformative pedagogy empowers you to move beyond transmitting information to fostering deep, authentic student learning. Contemporary Learning Creator mediates this through intuitive tools:</div><div class><br></div><div class><ul><li class><b>Didactic to Dynamic</b>: Shift from static teaching to interactive experiences.</li><li class><b>Technology Integration</b>: Embed videos, images, and custom components effortlessly.</li><li class><b>Scalable Documentation</b>: Manage project docs alongside courses in one space.<br><br></li></ul></div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0; background: var(--card_color);border-radius: 12px; box-shadow:  var(--box-shadow);"> <div class="11505"> <div class="content" ><div class="list accordion-opposite accordion-list"><ul style="border-radius: 12px;" id="ul-11505"><li class="accordion-item" id="reveal-li-239563"><a class="item-content item-link" href="#"> <div class="item-inner"> <div class="item-title">Advanced Pedagogy Details</div> </div></a><div class="accordion-item-content" ><div class="block"> <p class>Use features like left/right indents, colour pickers, and info icons to enhance engagement. Track progress with built-in analytics.</p></div></div></li></ul></div></div></div></div><div class="731277"><div class="content"><div style="box-sizing: border-box;padding: 0 16px;" class><div style="width: 720px;margin: 0 auto;display: flex;justify-content: flex-start;overflow: hidden;box-sizing: border-box;position: relative;" class><div class="timeline" id="timeline-731277" ><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-person-add" style="
-    font-size: 28px !important;"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Sign Up and Login</b><div><br></div><div>Visit https://app.contemporarylearninghub.co.za/creator.html and use OTP login. Enter your email to receive the code.</div></div></div></div><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-plus-circle" style=" font-size: 24px;"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Create Your First Course</b><div><br></div><div>Click "Create" and select "Multi-page Course". Add components like text editors or question builders.</div></div></div></div><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-pencil" style="
-    font-size: 28px !important;"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Build Content</b><div><br></div><div>Format with bold, lists, or alignments. Upload presentations via drag-and-drop.&nbsp; &nbsp;</div></div></div></div><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-share" style="font-size: 28px"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Publish and Share</b><div><br></div><div>Preview with "Continue", then publish. Share links with learners.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</div></div></div></div></div></div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="846038"><div class="content" ><p style="
-    border-bottom: 1px solid lightgrey;"><button style="width: 120px;height: 34px;border: 0;background: var(--bg);color: black;font-size: 16px;"><i class="bi bi-people"></i>&nbsp;&nbsp;Educators</button><button style="width: 120px;height: 34px;border: 0;background: var(--bg);color: var(--secondary_color);border-bottom: 1px solid;font-size: 16px;" class><i class="bi bi-mortarboard"></i>&nbsp;&nbsp;Learners</button></p>Engage with interactive modules featuring OTP login for secure access. Experience transformative learning through mediated technologies and real-world applications.<br><br><h3 class>Benefits of Transformative Pedagogy</h3><div>Transformative pedagogy empowers you to move beyond transmitting information to fostering deep, authentic student learning. Contemporary Learning mediates this through intuitive tools:</div><div><br></div><div class><b>Didactic to Dynamic</b>: Shift from static teaching to interactive experiences.</div><div class><b>Technology Integration</b>: Embed videos, images, and custom components effortlessly.</div><div class><b>Scalable Documentation</b>: Manage project docs alongside courses in one space.</div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0; background: var(--card_color);border-radius: 12px; box-shadow:  var(--box-shadow);"> <div class="195117"> <div class="content" ><div class="list accordion-opposite accordion-list"><ul style="border-radius: 12px;" id="ul-195117"><li class="accordion-item" id="reveal-li-372525"><a class="item-content item-link" href="#"> <div class="item-inner"> <div class="item-title">Advanced Pedagogy Details</div> </div></a><div class="accordion-item-content" ><div class="block"> <p class>Use features like left/right indents, color pickers, and info icons to enhance engagement. Track progress with built-in analytics.</p></div></div></li></ul></div></div></div></div></section><section id="apage812118" class="apage" data-maodule="812118"><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="631569"><div class="content" ><h2 class>Getting Started description: Set up your account, log in, and create your first course or documentation project in under 5 minutes</h2><h3>Prerequisites</h3></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;     background: var(--alt_color);border-radius: 12px; box-shadow:  var(--box-shadow);page-break-inside: avoid;"><div class="198163"><div class="content"><div style="padding:16px;" class><p class><i class="bi bi-info-circle"></i>&nbsp; &nbsp; Ensure you have:</p><p class></p><ul><li class>A modern web browser (Chrome, Firefox, Safari, or Edge) [Chrome is best]</li><li class>A valid email address for OTP verification</li><li>Internet connection for dashboard access</li></ul><p></p></div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="698913"><div class="content" >Open Learning Creator provides a simple web-based interface. No downloads required.</div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="492950"><div class="content" ><h2 class>Register and Log In with OTP</h2>Follow these steps to create your account and access the dashboard.</div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;     background: var(--alt_color);border-radius: 12px; box-shadow:  var(--box-shadow);page-break-inside: avoid;"><div class="823548"><div class="content"><div style="padding:16px;" class><span><i class="bi bi-lightbulb"></i></span>&nbsp; &nbsp;Use the same browser for consistent sessions.</div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="538106"><div class="content" ><h2 class>Dashboard Tour</h2>The dashboard features intuitive navigation for course creation and management.</div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;"><div class="794241"><div class="content"><div class="caption" style="text-align:center; border-bottom: 1px solid lightgrey;margin-bottom: 0.5em;">Dashboard Items</div><div id="newsprint-794241" class="newspaper_3"><i class="bi bi-book" style="color: var(--secondary_color);font-size: 24px;"></i><p class><b style="
-    font-size: 16px;
-">Courses</b><br>View, edit, and create multi-page courses.<br><br></p><i class="bi bi-puzzle" style="
-    color: var(--secondary_color);
-    font-size: 24px;
-    transform: rotate(135deg);
-    display: inline-block;
-"></i><p class><b style="
-    font-size: 16px;
-">Components</b><br>Access MCQ editors, true/false questions, and formatting tools.<br></p><i class="bi bi-folder2" style="
-    color: var(--secondary_color);
-    font-size: 24px;
-    display: inline-block;
-"></i><p class><b style="font-size: 16px;" class>Projects</b><br>Manage documentation spaces and upload presentations.<br><br></p></div></div></div> </div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="296780"><div class="content" ><b>Key sections include </b>Multi-page Course for structured learning, <b>Upload HTML</b> or <b>Upload Presentation</b> for quick imports, and formatting toolbar with bold, italic, lists, and alignment options.<div><br></div><h2 class>Create Your First Multi-Module Course</h2><div class>Build a course in minutes</div></div></div></div><div class="984677"><div class="content"><div style="box-sizing: border-box;padding: 0 16px;" class><div style="width: 720px;margin: 0 auto;display: flex;justify-content: flex-start;overflow: hidden;box-sizing: border-box;position: relative;"><div class="timeline" id="timeline-984677" ><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-plus-circle" style="
-    font-size: 24px;
+                            <section id="apage764058" class="apage aactive" data-maodule="764058">
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="631202">
+                                        <div class="content">Discover the Open Learning Creator platform, a SaaS tool
+                                            for creating and managing interactive educational content and documentation
+                                            spaces</div>
+                                    </div>
+                                </div>
 
-"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Start New Course</b><div><br></div><div class>From the dashboard, click <b>New Course</b>&nbsp;and click the <b>Multi-page Course</b> item.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</div><div>Enter a title like "Introduction to Learning Design".&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</div></div></div></div><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-file-earmark-plus" style="
-    font-size: 24px;
-"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Add Pages</b><div class><br></div><div class>Select a component and use the editor for include your content or transformative pedagogy sections.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</div></div></div></div><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-box-arrow-down" style="
-    font-size: 24px;
-"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Save and Preview</b><br><br><div class>As you create your course, you can <b class>Save</b>&nbsp;and <b>Preview</b>&nbsp;the course.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</div></div></div></div><div class="timeline-item"><div class="timeline-item-date"><i class="bi bi-rocket-takeoff" style="
-    font-size: 24px;
-"></i></div><div class="timeline-item-divider"></div><div class="timeline-item-content"><div class="timeline-item-inner"><b>Publish</b><div class><br></div><div class="">Review the pages, then click <b>Save File</b>, <b>Export to SCORM</b> (for your LMS) and as a <b>PDF </b>document via the browser's Print function (for the best result, activate <i class="bi bi-check-square-fill"></i> Background graphics).</div><br><div class>Share the course link with students.</div></div></div></div></div></div></div></div></div><div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;"><div class="542804"><div class="content" ><h2 class>Add Text and Basic Formatting</h2>Enhance content with the built-in editor.<div><br></div><p style=" border-bottom: 1px solid lightgrey;" class><button style="width: 166px;height: 34px;border: 0;background: var(--bg);color: var(--secondary_color);font-size: 16px;border-bottom: 1px solid;" class><i class="bi bi-fonts"></i>&nbsp;&nbsp;Text Formatting</button><button style="width: 210px;height: 34px;border: 0;background: var(--bg);color: black;/* border-bottom: 1px solid; */font-size: 16px;" class><i class="bi bi-text-left"></i>&nbsp;&nbsp;Alignment and Colours</button><button style="width: 210px;height: 34px;border: 0;background: var(--bg);/* color: var(--secondary_color); *//* border-bottom: 1px solid; */font-size: 16px;" class>&nbsp;&nbsp;Interactive Components</button></p><div class><ul><li class><b>Bold&nbsp;</b>(<code class>_format_bold_</code>), <b>Italic</b> (<code>_format_italic_</code>),</li><li class>Lists: numbered (<code>_format_list_numbered_</code>), bulleted (<code>_format_list_bulleted_</code>)</li><li class>Headings: H1, H2, H3</li></ul></div><div class><br>Add links: highlight text, click <code>_link_</code>, enter external address.<br><br></div>
-<p style=" border-bottom: 1px solid lightgrey;" class><button style="width: 166px;height: 34px;border: 0;background: var(--bg);color: black;font-size: 16px;/* border-bottom: 1px solid; */" class><i class="bi bi-fonts"></i>&nbsp;&nbsp;Text Formatting</button><button style="width: 210px;height: 34px;border: 0;background: var(--bg);color: var(--secondary_color);/* border-bottom: 1px solid; */font-size: 16px;border-bottom: 1px solid;" class><i class="bi bi-text-left"></i>&nbsp;&nbsp;Alignment and Colours</button><button style="width: 210px;height: 34px;border: 0;background: var(--bg);/* color: var(--secondary_color); *//* border-bottom: 1px solid; */font-size: 16px;" class>&nbsp;&nbsp;Interactive Components</button></p><div class><ul><li class>Align: left (<code>_format_align_left_</code>), center (<code>_format_align_center_</code>), right, justify</li><li class>Insert images: click <code>_image_ icon</code></li><li class>Colors: Access palette for custom shades like brand color #BB2649</li></ul><div><br></div><div class>For advanced: upload HTML or Keynote ZIP files.<br><br></div></div><p style=" border-bottom: 1px solid lightgrey;" class><button style="width: 166px;height: 34px;border: 0;background: var(--bg);color: black;font-size: 16px;/* border-bottom: 1px solid; */" class><i class="bi bi-fonts"></i>&nbsp;&nbsp;Text Formatting</button><button style="width: 210px;height: 34px;border: 0;background: var(--bg);color: black;font-size: 16px;" class><i class="bi bi-text-left"></i>&nbsp;&nbsp;Alignment and Colours</button><button style="width: 210px;height: 34px;border: 0;background: var(--bg);color: var(--secondary_color);border-bottom: 1px solid;font-size: 16px;" class>&nbsp;&nbsp;Interactive Components</button></p><div class><ul><li>Add MCQ: Use <b>MCQ Question Edito</b>r, set options, click <b>Continue</b>.</li><li class>True/False: <b>True False Editor</b>, add statements.</li><li class>Indent: left/right indent icons for structured content.</li></ul><div><br></div><div>You're ready to create engaging courses! Return to the dashboard and experiment.</div></div></div></div></div></section>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="399862">
+                                        <div class="content">
+                                            <h2 class>Overview</h2>Contemporary Open Learning Creator is a powerful SaaS
+                                            platform designed for educators and organisations to create, manage, and
+                                            deliver interactive educational content. You can build multi-page courses,
+                                            design engaging assessments like MCQs and true/false questions, and organise
+                                            documentation spaces efficiently. The platform emphasises transformative
+                                            pedagogy, shifting from traditional didactic methods to technology-mediated,
+                                            authentic student learning experiences.<div><br></div>
+                                            <div>With tools for uploading HTML presentations, Keynote zips, and rich
+                                                text editing (bold, italic, lists, alignments), you streamline content
+                                                creation. Access your dashboard at
+                                                https://app.contemporarylearninghub.co.za/creator.html to get started.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;">
+                                    <div class="593325">
+                                        <div class="content">
+                                            <div class="caption"
+                                                style="text-align:center; border-bottom: 1px solid lightgrey;margin-bottom: 0.5em;">
+                                                Key features</div>
+                                            <div id="newsprint-593325" class="newspaper_3" style="text-align: center;">
+                                                <i class="bi bi-book"
+                                                    style="color: var(--secondary_color);font-size: 24px;text-align: center;"></i>
+                                                <p style="font-size:16px;"><b class>Interactive Course Builder</b></p>
+                                                <p style="text-align:left;">Create multi-page courses with components
+                                                    like MCQ editors,
+                                                    true/false questions, and external links. Supports rich formatting
+                                                    and alignment options.</p><i class="bi bi-upload"
+                                                    style="color: var(--secondary_color);font-size: 24px;"></i>
+                                                <p style="font-size:16px;"><b class>Content Uploads</b></p>
+                                                <p style="text-align:left;">Easily upload HTML files, Mac Keynote ZIPs,
+                                                    or presentations. Convert
+                                                    them into interactive modules seamlessly.</p>
+                                                <p><br></p><i class="bi bi-lightning-charge"
+                                                    style="color: var(--secondary_color);font-size: 24px;"></i>
+                                                <p style="font-size:16px;"><b class>Transformative Tools</b></p>
+                                                <p style="text-align:left;">Leverage pedagogy-focused features for
+                                                    authentic learning, including
+                                                    statement builders and visual editors.</p>
+                                                <p><br></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="549164">
+                                        <div class="content">
+                                            <h2 class>For Educators and Learners</h2>
+                                            <div class="grid">
+                                                <details name="alpha" style="--n: 1" open>
+                                                    <summary><span><i
+                                                                class="bi bi-people"></i>&nbsp;&nbsp;Educators</span>
+                                                    </summary>
+                                                    <div class><br>Transformative pedagogy empowers you to move beyond
+                                                        transmitting information to fostering deep, authentic student
+                                                        learning. Contemporary Learning Creator mediates this through
+                                                        intuitive tools:</div>
+                                                    <div class><br></div>
+                                                    <div class>
+                                                        <ul>
+                                                            <li class><b>Didactic to Dynamic</b>: Shift from static
+                                                                teaching to
+                                                                interactive experiences.</li>
+                                                            <li class><b>Technology Integration</b>: Embed videos,
+                                                                images, and
+                                                                custom components effortlessly.</li>
+                                                            <li class><b>Scalable Documentation</b>: Manage project docs
+                                                                alongside courses in one space.<br><br></li>
+                                                        </ul>
+                                                    </div>
+                                                </details>
+
+                                                <details name="alpha" style="--n: 2">
+                                                    <summary><span><i
+                                                                class="bi bi-mortarboard"></i>&nbsp;&nbsp;Learners</span>
+                                                    </summary>
+                                                    <div class><br>
+                                                        </p>Engage with interactive modules featuring OTP login for
+                                                        secure access.
+                                                        Experience transformative learning through mediated technologies
+                                                        and
+                                                        real-world applications.<br><br>
+                                                        <h3 class>Benefits of Transformative Pedagogy</h3>
+                                                        <div>Transformative pedagogy empowers you to move beyond
+                                                            transmitting
+                                                            information to fostering deep, authentic student learning.
+                                                            Contemporary
+                                                            Learning mediates this through intuitive tools:</div>
+                                                        <div><br></div>
+                                                        <div class><b>Didactic to Dynamic</b>: Shift from static
+                                                            teaching to
+                                                            interactive experiences.</div>
+                                                        <div class><b>Technology Integration</b>: Embed videos, images,
+                                                            and custom
+                                                            components effortlessly.</div>
+                                                        <div class><b>Scalable Documentation</b>: Manage project docs
+                                                            alongside
+                                                            courses in one space.</div>
+                                                    </div>
+                                                    <br>
+                                                </details>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <div
+                                        style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0; background: var(--card_color);border-radius: 12px; box-shadow:  var(--box-shadow);">
+                                        <div class="11505">
+                                            <div class="content">
+                                                <div class="list accordion-opposite accordion-list">
+                                                    <ul style="border-radius: 12px;" id="ul-11505">
+                                                        <li class="accordion-item" id="reveal-li-239563"><a
+                                                                class="item-content item-link" href="#">
+                                                                <div class="item-inner">
+                                                                    <div class="item-title">Advanced
+                                                                        Pedagogy Details</div>
+                                                                </div>
+                                                            </a>
+                                                            <div class="accordion-item-content" aria-hidden="true">
+                                                                <div class="block">
+                                                                    <p class="">Use features like
+                                                                        left/right indents, colour
+                                                                        pickers, and info icons to
+                                                                        enhance engagement. Track
+                                                                        progress with built-in
+                                                                        analytics.</p>
+                                                                </div>
+                                                            </div>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="timeline" id="timeline-731277">
+                                        <div class="timeline-item">
+                                            <div class="timeline-item-date"><i class="bi bi-person-add"
+                                                    style="font-size: 28px !important;"></i></div>
+                                            <div class="timeline-item-divider"></div>
+                                            <div class="timeline-item-content">
+                                                <div class="timeline-item-inner"><b>Sign Up and
+                                                        Login</b>
+                                                    <div><br></div>
+                                                    <div>Visit
+                                                        https://contemporarylearninghub.co.za/creator.html
+                                                        and use OTP login. Enter your email to receive
+                                                        the
+                                                        code.</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-item-date"><i class="bi bi-plus-circle"
+                                                    style=" font-size: 24px;"></i></div>
+                                            <div class="timeline-item-divider"></div>
+                                            <div class="timeline-item-content">
+                                                <div class="timeline-item-inner"><b>Create Your First
+                                                        Course</b>
+                                                    <div><br></div>
+                                                    <div>Click "New File" and select "Multi-page
+                                                        Course".
+                                                        Add
+                                                        components like text editors or question
+                                                        builders.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-item-date"><i class="bi bi-pencil"
+                                                    style="font-size: 28px !important;"></i></div>
+                                            <div class="timeline-item-divider"></div>
+                                            <div class="timeline-item-content">
+                                                <div class="timeline-item-inner"><b>Build Content</b>
+                                                    <div><br></div>
+                                                    <div>Format with bold, lists, or alignments. Upload
+                                                        presentations via drag-and-drop.&nbsp; &nbsp;
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-item-date"><i class="bi bi-share"
+                                                    style="font-size: 28px"></i></div>
+                                            <div class="timeline-item-divider"></div>
+                                            <div class="timeline-item-content">
+                                                <div class="timeline-item-inner"><b>Publish and
+                                                        Share</b>
+                                                    <div><br></div>
+                                                    <div>Preview with "Continue", then publish. Share
+                                                        links
+                                                        with learners.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                        &nbsp; &nbsp;&nbsp;</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <br>
+                                </div>
+                            </section>
+                            <section id="apage812118" class="apage" data-maodule="812118">
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="631569">
+                                        <div class="content">
+                                            <h2 class>Getting Started description: Set up your account, log in, and
+                                                create your first course or documentation project in under 5 minutes
+                                            </h2>
+                                            <h3>Prerequisites</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;     background: var(--alt_color);border-radius: 12px; box-shadow:  var(--box-shadow);page-break-inside: avoid;">
+                                    <div class="198163">
+                                        <div class="content">
+                                            <div style="padding:16px;" class>
+                                                <p><i class="bi bi-info-circle"></i>&nbsp; &nbsp; Ensure you have:
+                                                </p>
+                                                <p></p>
+                                                <ul>
+                                                    <li class>A modern web browser (Chrome, Firefox, Safari, or Edge)
+                                                        [Chrome is best]</li>
+                                                    <li class>A valid email address for OTP verification</li>
+                                                    <li>Internet connection for dashboard access</li>
+                                                </ul>
+                                                <p></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="698913">
+                                        <div class="content">Open Learning Creator provides a simple web-based
+                                            interface. No downloads required.</div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="492950">
+                                        <div class="content">
+                                            <h2 class>Register and Log In with OTP</h2>Follow these steps to create your
+                                            account and access the dashboard.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;     background: var(--alt_color);border-radius: 12px; box-shadow:  var(--box-shadow);page-break-inside: avoid;">
+                                    <div class="823548">
+                                        <div class="content">
+                                            <div style="padding:16px;" class><span><i
+                                                        class="bi bi-lightbulb"></i></span>&nbsp;
+                                                &nbsp;Use the same
+                                                browser for consistent sessions.</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="538106">
+                                        <div class="content">
+                                            <h2 class>Dashboard Tour</h2>The dashboard features intuitive navigation for
+                                            course creation and management.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0;">
+                                    <div class="794241">
+                                        <div class="content">
+                                            <div class="caption"
+                                                style="text-align:center; border-bottom: 1px solid lightgrey;margin-bottom: 0.5em;">
+                                                Dashboard Items</div>
+                                            <div id="newsprint-794241" class="newspaper_3" style="text-align: center;">
+                                                <i class="bi bi-book"
+                                                    style="color: var(--secondary_color);font-size: 24px;"></i>
+                                                <p><b style="font-size: 16px;">Courses</b>
+                                                <p style="text-align:left;">View, edit, and
+                                                    create multi-page courses.<br><br></p><i class="bi bi-puzzle"
+                                                    style="color: var(--secondary_color);font-size: 24px;transform: rotate(135deg);display: inline-block;"></i>
+                                                <p><b style="font-size: 16px;">Components</b>
+                                                <p style="text-align:left;">Access MCQ
+                                                    editors, true/false questions, and formatting tools.<br></p><i
+                                                    class="bi bi-folder2"
+                                                    style=" color: var(--secondary_color);font-size: 24px;display: inline-block;"></i>
+                                                <p><b style="font-size: 16px;" class>Projects</b>
+                                                <p style="text-align:left;">Manage
+                                                    documentation spaces and upload presentations.<br>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="296780">
+                                        <div class="content"><b>Key sections include </b>Multi-page Course for
+                                            structured learning, <b>Upload HTML</b> or <b>Upload Presentation</b> for
+                                            quick imports, and formatting toolbar with bold, italic, lists, and
+                                            alignment options.<div><br></div>
+                                            <h2 class>Create Your First Multi-Module Course</h2>
+                                            <div class>Build a course in minutes</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="984677">
+                                    <div class="content">
+                                        <div style="box-sizing: border-box;padding: 0 16px;" class>
+                                            <div
+                                                style="width: 720px;margin: 0 auto;display: flex;justify-content: flex-start;overflow: hidden;box-sizing: border-box;position: relative;">
+                                                <div class="timeline" id="timeline-984677">
+                                                    <div class="timeline-item">
+                                                        <div class="timeline-item-date"><i class="bi bi-plus-circle"
+                                                                style="font-size: 24px;"></i></div>
+                                                        <div class="timeline-item-divider"></div>
+                                                        <div class="timeline-item-content">
+                                                            <div class="timeline-item-inner"><b>Start New Course</b>
+                                                                <div><br></div>
+                                                                <div class>From the dashboard, click <b>New
+                                                                        Course</b>&nbsp;and click the <b>Multi-page
+                                                                        Course</b> item.&nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp;&nbsp;</div>
+                                                                <div>Enter a title like "Introduction to Learning
+                                                                    Design".&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp;</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="timeline-item">
+                                                        <div class="timeline-item-date"><i
+                                                                class="bi bi-file-earmark-plus"
+                                                                style="font-size: 24px;"></i></div>
+                                                        <div class="timeline-item-divider"></div>
+                                                        <div class="timeline-item-content">
+                                                            <div class="timeline-item-inner"><b>Add Pages</b>
+                                                                <div class><br></div>
+                                                                <div class>Select a component and use the editor for
+                                                                    include your content or transformative pedagogy
+                                                                    sections.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp;&nbsp;</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="timeline-item">
+                                                        <div class="timeline-item-date"><i class="bi bi-box-arrow-down"
+                                                                style="font-size: 24px;"></i></div>
+                                                        <div class="timeline-item-divider"></div>
+                                                        <div class="timeline-item-content">
+                                                            <div class="timeline-item-inner"><b>Save and
+                                                                    Preview</b><br><br>
+                                                                <div class>As you create your course, you can <b
+                                                                        class>Save</b>&nbsp;and
+                                                                    <b>Preview</b>&nbsp;the
+                                                                    course.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                                                    &nbsp; &nbsp; &nbsp;
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="timeline-item">
+                                                        <div class="timeline-item-date"><i class="bi bi-rocket-takeoff"
+                                                                style="font-size: 24px;"></i></div>
+                                                        <div class="timeline-item-divider"></div>
+                                                        <div class="timeline-item-content">
+                                                            <div class="timeline-item-inner"><b>Publish</b>
+                                                                <div class><br></div>
+                                                                <div class="">Review the pages, then click <b>Save
+                                                                        File</b>, <b>Export to SCORM</b> (for your LMS)
+                                                                    and as a <b>PDF </b>document via the browser's Print
+                                                                    function (for the best result, activate <i
+                                                                        class="bi bi-check-square-fill"></i> Background
+                                                                    graphics).</div><br>
+                                                                <div class>Share the course link with students.</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="542804">
+                                        <div class="content">
+                                            <h2 class>Add Text and Basic Formatting</h2>Enhance content with the
+                                            built-in editor.<div><br></div>
+                                            <div class="grid">
+                                                <details name="alpha2" style="--n: 1" open>
+                                                    <summary style="width:180px"><i class="bi bi-fonts"></i><span
+                                                            style="margin-top: -30px;margin-left: 15px;">&nbsp;&nbsp;Text&nbsp;Formatting</span>
+                                                    </summary>
+                                                    <div><br>Transformative pedagogy empowers you to move beyond
+                                                        transmitting
+                                                        information to fostering deep, authentic student learning.
+                                                        Contemporary
+                                                        Learning Planner mediates this through intuitive tools:</div>
+                                                    <div class><br></div>
+                                                    <div>
+                                                        <ul>
+                                                            <li><b>Bold&nbsp;</b>(<code>_format_bold_</code>),
+                                                                <b>Italic</b> (<code>_format_italic_</code>),
+                                                            </li>
+                                                            <li>Lists: numbered (<code>_format_list_numbered_</code>),
+                                                                bulleted (<code>_format_list_bulleted_</code>)</li>
+                                                            <li>Headings: H1, H2, H3</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div><br>Add links: highlight text, click <code>_link_</code>, enter
+                                                        external address.<br><br>
+                                                    </div>
+                                                </details>
+                                                <details name="alpha2" style="--n: 2">
+                                                    <summary style="width:200px">
+                                                        <i class="bi bi-text-left"></i><span
+                                                            style="margin-top: -30px;margin-left: 15px;">&nbsp;&nbsp;Alignment&nbsp;and&nbsp;Colours</span>
+                                                    </summary>
+                                                    <div><br>
+                                                        <ul>
+                                                            <li>Align: left (<code>_format_align_left_</code>), center
+                                                                (<code>_format_align_center_</code>), right, justify
+                                                            </li>
+                                                            <li>Insert images: click <code>_image_icon</code></li>
+                                                            <li>Colors: Access palette for custom shades like brand
+                                                                color
+                                                                #BB2649</li>
+                                                        </ul>
+                                                        <div><br></div>
+                                                        <div>For advanced: upload HTML or Keynote ZIP files.<br><br>
+                                                        </div>
+                                                    </div>
+                                                </details>
+                                                <details name="alpha2" style="--n: 3">
+                                                    <summary style="width:200px">
+                                                        <span>&nbsp;&nbsp;&nbsp;&nbsp;Interactive&nbsp;Components</span>
+                                                    </summary>
+                                                    <div><br>
+                                                        <div>
+                                                            <ul>
+                                                                <li>Add MCQ: Use <b>MCQ Question Edito</b>r, set
+                                                                    options, click
+                                                                    <b>Continue</b>.
+                                                                </li>
+                                                                <li>True/False: <b>True False Editor</b>, add
+                                                                    statements.</li>
+                                                                <li>Indent: left/right indent icons for structured
+                                                                    content.</li>
+                                                            </ul>
+                                                            <div><br></div>
+                                                            <div>You're ready to create engaging courses! Return to the
+                                                                dashboard
+                                                                and experiment.</div>
+                                                        </div>
+                                                    </div>
+                                                </details>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            <section id="apage642554" class="apage" data-maodule="642554">
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="94556">
+                                        <div class="content">
+                                            <h2>Multi-page Course</h2>
+                                            The interactive Course Builder allows you to develop multi-page on-line
+                                            courses. Such online course includes a number of different topics (Modules),
+                                            interactives learning components (Tabs) that are presented individually
+                                            (introdunction, activities and quizzes). All the modules are available in a
+                                            Memu component.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 24px;">
+                                    <div class="453691">
+                                        <div class="caption"
+                                            style="text-align:center; border-bottom: 1px solid lightgrey;margin-bottom: 0.5em;">
+                                            Key structures</div>
+
+                                        <div style="display: grid;grid-template-columns: repeat(3, 1fr);gap: 14px;">
+                                            <div class="grid-cell" style="text-align: center;"><br>
+                                                <img src="../img/m1.png"><br>
+                                                <p><b>Module</b></p>
+                                                <p style="text-align: left;">A module covers a single, coherent topic
+                                                    that can stand alone and links with other modules, to build a larger
+                                                    course.</p>
+                                            </div>
+                                            <div class="grid-cell" style="text-align: center;"><br>
+                                                <img src="../img/m2.png">
+                                                <p><b>Units</b></p>
+                                                <p style="text-align: left;">Units include the introduction to the module
+                                                    topic and the related
+                                                    activities. Activities can include discussions and
+                                                    assignments.&nbsp;
+                                                </p>
+                                            </div>
+                                            <div class="grid-cell" style="text-align: center;"><br>
+                                                <img src="../img/m3.png">
+                                                <p><b>Unit Subsection</b><br></p>
+                                                <p style="text-align: left;">Each Unit subsection include Information, associated activities and a quiz.</p>
+                                            </div>
+                                        </div><br>
+
+                                    </div><br>
+                                    <div class="caption"
+                                        style="text-align:center; border-bottom: 1px solid lightgrey;margin-bottom: 0.5em;">
+                                        An example of a single moblie example from KnowHow <span
+                                            style="text-transform:initial">(Fig.
+                                            1)</span>
+                                        <pre class="infoLink"
+                                            onclick="updateInformation('https://contemporarylearninghub.co.za/knowhow/index.html');"
+                                            target="_blank" class="external">i</pre>
+                                    </div>
+                                    <img src="../img/m4.png"><br>
+                                    <p><b>Figure 1</b>: Multi-Module (Units and Unit Subsection)</p>
+                                    <p>However, if you only use Modules and Units, and keep the module title to a
+                                        <b>single word</b>, the system will generatare a single file with sections and subsection.
+                                    </p>
+                                    <br>
+                                    <div class="caption"
+                                        style="text-align:center; border-bottom: 1px solid lightgrey;margin-bottom: 0.5em;">
+                                        An example of a single example <span style="text-transform:initial">(Fig.
+                                            2)</span>
+                                        <pre class="infoLink"
+                                            onclick="updateInformation('https://contemporarylearninghub.co.za/index.html');"
+                                            target="_blank" class="external">i</pre>
+                                    </div>
+                                    <img src="../img/m5.png">
+                                    <p><b>Figure: 2</b>: Single file (Module and Units)</p>
+                                </div>
+
+                            </section>
+                            <section id="apage328691" class="apage" data-maodule="328691">
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="524682">
+                                        <div class="content">
+                                            <h2 class>The Best Way to Lay Out a Multi-page Layout, including Tabs</h2>
+                                            <p class>The About component creates the index from the major component
+                                                headers
+                                                (Modules, Table and the first Information header) you developed for your
+                                                multi-page course (Fig. 1).</p>
+                                            <div id="about-placement">
+                                                <table>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td style="width:188px; margin:6px;">
+                                                                <div class="about-top">About</div>
+                                                                <div class="about-bottom">Synopsis<br>
+                                                                </div>
+                                                            </td>
+                                                            <td style="width:188px; margin:6px;">
+                                                                <div class="about-top">Design<span
+                                                                        class="infoLink">1</span>
+                                                                </div>
+                                                                <div class="about about-middle">Frameworks<span
+                                                                        class="infoLink">2</span><br><span
+                                                                        style="text-transform: initial; font-size: 12px;">A
+                                                                        Learning Design Framework<span
+                                                                            class="infoLink">3</span></span>
+                                                                </div>
+                                                                <div class="about about-middle">Authenticity<span
+                                                                        class="infoLink">2</span><br><span
+                                                                        style="text-transform: initial; font-size: 12px;">Authentic
+                                                                        Learning and Assessment</span></div>
+                                                                <div class="about about-middle">Media<span
+                                                                        class="infoLink">2</span><br><span
+                                                                        class="infoLink">3</span><span
+                                                                        style="text-transform: initial; font-size: 12px;">Explore
+                                                                        the KnowHow Early Learning course</span></div>
+                                                                <div class="about about-middle">AI<span
+                                                                        class="infoLink">2</span><br><span
+                                                                        style="text-transform: initial; font-size: 12px;">Rethinking
+                                                                        Teaching and Learning with AI<span
+                                                                            class="infoLink">3</span></span></div>
+                                                                <div class="about about-bottom">Tools<span
+                                                                        class="infoLink">2</span><br><span
+                                                                        style="text-transform: initial; font-size: 12px;">Tools
+                                                                        to Support Online Learning<span
+                                                                            class="infoLink">3</span></span>
+                                                                </div>
+                                                            </td>
+                                                            <td style="width:188px; margin:6px;">
+                                                                <div class="about-top">Consolidation</div>
+                                                                <div class="about about-middle">Framework<br><span
+                                                                        style="text-transform: initial; font-size: 12px;">Technology-MediatedLearning
+                                                                        Framework</span></div>
+                                                                <div class="about about-bottom">Integration<br><span
+                                                                        style="text-transform: initial; font-size: 12px;">Integration
+                                                                        of Theoretical Constructs</span></div>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                                <p class><b>Figure 2:</b> The About Component is created using the
+                                                    Modules<span class="infoLink">1</span>, Units<span
+                                                        class="infoLink">2</span> and
+                                                    the
+                                                    first Information headers<span class="infoLink">3</span>.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="572246">
+                                        <div class="content">
+                                            <h2 class>Futhermore</h2>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="42722" style="margin-left: -150px;">
+                                    <div class="content" style="    padding-bottom: 18px;">
+                                        <div style="box-sizing: border-box;padding: 0 16px;">
+                                            <div
+                                                style="margin: 0 auto;overflow: hidden;box-sizing: border-box;position: relative;">
+                                                <div class="timelinea timeLine" id="timeline-42722">
+                                                    <div class="timelinea__component" id="timeline-42722">
+                                                        <div class="timelinea__date timelinea__date--right"><br></div>
+                                                    </div>
+                                                    <div class="timelinea__middle">
+                                                        <div class="timelinea__point"></div>
+                                                    </div>
+                                                    <div class="timelinea__component timelinea__component--bg">
+                                                        <h2 class="timelinea__title">Set the expectation</h2>
+                                                        <p class="timelinea__paragraph">Use the
+                                                            Focus-Outcoumes-Competences
+                                                            component</p>
+                                                    </div>
+                                                    <div></div>
+                                                </div>
+                                                <div class="timelinea timeLine" id="timeline-42722">
+                                                    <div class="timelinea__component">
+                                                        <div class="timelinea__date timelinea__date--right"><br></div>
+                                                    </div>
+                                                    <div class="timelinea__middle">
+                                                        <div class="timelinea__point"></div>
+                                                    </div>
+                                                    <div class="timelinea__component timelinea__component--bg">
+                                                        <h2 class="timelinea__title">Introduce the learning materials
+                                                        </h2>
+                                                        <p class="timelinea__paragraph">Good practice to start with the
+                                                            Information component.<br>Add the Information component.</p>
+                                                    </div>
+                                                    <div onclick="deleteTimeline(42722)"
+                                                        style="margin-left: -32px;margin-top: -12px;width: 10px;text-align: right;cursor:pointer;z-index:1000;">
+                                                    </div>
+                                                </div>
+                                                <div class="timelinea timeLine" id="timeline-42722">
+                                                    <div class="timelinea__component">
+                                                        <div class="timelinea__date timelinea__date--right"><br></div>
+                                                    </div>
+                                                    <div class="timelinea__middle">
+                                                        <div class="timelinea__point"></div>
+                                                    </div>
+                                                    <div class="timelinea__component timelinea__component--bg">
+                                                        <h2 class="timelinea__title">Include at least one Activity?<br>
+                                                        </h2>
+                                                        <p class="timelinea__paragraph">The Activity component helps you
+                                                            create the authentic learning activity.<br>You could also
+                                                            insert
+                                                            the Activity Group component (information, Activity and
+                                                            Resources).</p>
+                                                    </div>
+                                                    <div onclick="deleteTimeline(42722)"
+                                                        style="margin-left: -32px;margin-top: -12px;width: 10px;text-align: right;cursor:pointer;z-index:1000;">
+                                                    </div>
+                                                </div>
+                                                <div class="timelinea timeLine" id="timeline-42722">
+                                                    <div class="timelinea__component">
+                                                        <div class="timelinea__date timelinea__date--right"><br></div>
+                                                    </div>
+                                                    <div class="timelinea__middle">
+                                                        <div class="timelinea__point"></div>
+                                                    </div>
+                                                    <div class="timelinea__component timelinea__component--bg">
+                                                        <h2 class="timelinea__title">What have you learnt?</h2>
+                                                        <p class="timelinea__paragraph">Ask the participants to describe
+                                                            what the have learning.</p>
+                                                    </div>
+                                                    <div onclick="deleteTimeline(42722)"
+                                                        style="margin-left: -32px;margin-top: -12px;width: 10px;text-align: right;cursor:pointer;z-index:1000;">
+                                                    </div>
+                                                </div>
+                                                <div class="timelinea">
+                                                    <div class="timelinea__component">
+                                                        <div class="timelinea__date timelinea__date--right"></div>
+                                                    </div>
+                                                    <div class="timelinea__middle">
+                                                        <div class="timelinea__point timelinea__point--bottom"></div>
+                                                    </div>
+                                                    <div
+                                                        class="timelinea__component timelinea__component--bottom timelinea__component--bg">
+                                                        <br>
+                                                        <p></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            <section id="apage742931" class="apage" data-maodule="742931">
+                                <div style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;">
+                                    <div class="672987">
+                                        <div class="content">
+                                            <h2 class>How to Create Presentations</h2>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0; background: var(--card_color);border-radius: 12px; box-shadow:  var(--box-shadow);page-break-inside: avoid;">
+                                    <div class="747102">
+                                        <div class="content">
+                                            <div style="background: var(--card_color);color: var(--color);font-size: 16px;font-weight: 600;padding: 4px 16px;line-height: 38px;border-top-left-radius: 12px; border-top-right-radius: 12px; cursor: default;"
+                                                class>Apple Keynote Presentation</div>
+                                            <div style="position: relative; padding: 14px;" class>
+                                                <ol class="alt-number-list">
+                                                    <li class style="color: var(--color) !important;">Open your
+                                                        presentation
+                                                        in the <b>Keynote app</b> on your Mac.</li>
+                                                    <li class style="color: var(--color) !important;">Click on
+                                                        <b>File</b>
+                                                        in the top menu bar, hover over <b>Export To,</b> and select
+                                                        <b>HTML...</b>
+                                                    </li>
+                                                    <li class style="color: var(--color) !important;"><span class>Select
+                                                            a
+                                                            <b>save location</b>, name your project, and click
+                                                            <b>Export</b>.</span></li>
+                                                    <li class
+                                                        style="color: var(--color) !important;/* font-weight: bold; */">
+                                                        <span class><b>Upload </b>the exported folder to your <b>web
+                                                                hosting
+                                                                folder.</b></span>
+                                                    </li>
+                                                    <li class style="color: var(--color) !important;"><span
+                                                            class><b>Add</b>&nbsp;the Presentation (HTML) component,
+                                                            click
+                                                            the
+                                                            <pre class="infoLink" style="font-style: normal;">+</pre>,
+                                                            and
+                                                            insert the presentation&nbsp; folder/index.html.
+                                                        </span></li>
+                                                    <li class style="color: var(--color) !important;"><b>Download
+                                                        </b>your
+                                                        Create <b>document </b>and upload it to the same <b>web hosting
+                                                            folder.</b></li>
+                                                </ol>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div
+                                    style="max-width:720px; width: calc(100% - 40px); margin: 0 auto 36px;padding: 0; background: var(--card_color);border-radius: 12px; box-shadow:  var(--box-shadow);page-break-inside: avoid;">
+                                    <div class="430971">
+                                        <div class="content">
+                                            <div style="background: var(--card_color);color: var(--color);font-size: 16px;font-weight: 600;padding: 4px 16px;line-height: 38px;border-top-left-radius: 12px; border-top-right-radius: 12px; cursor: default;"
+                                                class>Google Slides</div>
+                                            <div style="position: relative; padding: 14px; color: var(--color) !important;"
+                                                class>
+                                                <ol class="alt-number-list">
+                                                    <li>Create a <b>16:9</b> ratio for your <b class>Google Slides</b>
+                                                        presantion.</li>
+                                                    <li>Open <b class>Google Slides</b> and <b>select</b> the
+                                                        presentation.
+                                                    </li>
+                                                    <li>Click <b>File</b> <b>Share</b> <b>Publish </b>to web.</li>
+                                                    <li>Select the <b>Embed</b> tab.</li>
+                                                    <li><b>Select </b>and <b>copy</b> the iframe ....</li>
+                                                    <li>Select the <b>Presentation (HTML) </b>component.</li>
+                                                    <li><b>Paste </b>the &lt;iframe ... in the space and
+                                                        <b>click</b>&nbsp;the <b>Continue</b> button.
+                                                    </li>
+                                                    <li>The Presentation <b>appears</b>.</li>
+                                                </ol>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
                         </div>
                     </div>
                 </div>
             </div>
-
         </div>
 
         <div id="module-cover"></div>
@@ -1906,9 +2874,6 @@
         function manageEditor(id) {
             //
         }
-
-        
-
 
 
         function doShowAbout() {
@@ -1975,38 +2940,43 @@
             window.open(id, "_blank");
         }
 
+
+
         function checkScoreMCQ(quizid, ans) {
-            var quizzes = document.getElementsByClassName('check-' + quizid);
-            ans = '';
-            var n;
-            for (var i = 0; i < quizzes.length; i++) {
-                ans = ans + Number(quizzes[i].value).toString(3);
-            }
             var data = document.getElementsByClassName('quiz-' + quizid);
-            var result = '';
+            var result = '1';
             for (var i = 0; i < data.length; i++) {
                 if (data[i].checked) {
-                    result += '2';
-                } else {
                     result += '1';
+                } else {
+                    result += '0';
                 }
             }
-
-            var value = ans;
-            var totalCorrect = ans.split("2").length - 1;
+            var value = document.getElementsByClassName('check-' + quizid);
+            ans = '1';
+            for (var i = 0; i < value.length; i++) {
+                ans += value[i].value;
+            }
+            var totalCorrect = value.length; //value.split("1").length - 2;
             var cnt = 0;
             for (var i = 1; i < result.length; i++) {
-                if ((result[i] === value[i]) && (value[i] === '2')) {
+                if (result[i] === '1' && ans[i] === '1') {
                     cnt++;
                 }
             }
-            var percent = Math.floor((cnt * 100) / (totalCorrect));
-            if (percent < 0) { percent = 0; }
+            var percent = 0;
+            if (cnt > 0) {
+                percent = Math.floor((cnt * 100) / (totalCorrect));
+            }
             var add = '';
-            if (percent > 74) { add = "<br>Well done!"; }
+            if (percent > 74) {
+                add = "<br>Well done!";
+            }
             app.dialog.alert("You scored " + percent + "%." + add, 'Quiz Result');
+            if (typeof interAction === "function") {
+                interAction(quizid, (percent / 10));
+            }
         }
-
 
 
         function addMCQSlides(id) { //}), data){
@@ -2035,11 +3005,13 @@
                     } else {
                         answer += '1';
                     }
+
                     content += addMCQItem(icnt, cnt, id, data[i], qcnt);
                     cnt++;
                     icnt++;
                 }
             }
+
             var r = parseInt(answer, 3);
             content += '</div></div><input class="check-' + id + '" type="hidden"  value="' + r + '">';
 
@@ -2234,7 +3206,6 @@
             if (document.getElementById('activityBar-' + parent) !== null) {
                 var theBar = document.getElementById('activityBar-' + parent);
                 var children = theBar.children;
-                console.log(children.length);
                 if (children.length > 1) {
                     theBar.classList.remove('hide');
                 }
@@ -2311,6 +3282,7 @@
 
 
         function showPage(pageNumber, effect = 'fade') {
+            if (document.getElementById('page'+pageNumber) !== null) {
 
             if (!document.startViewTransition) {
                 document.querySelectorAll('.apage').forEach(p => p.classList.remove('aactive'));
@@ -2328,6 +3300,7 @@
                 document.documentElement.classList.remove(effect);
             });
             document.getElementById('allwidgetscc').scrollIntoView();
+            }
         }
 
         var tabcontainer = 0;
@@ -2363,24 +3336,24 @@
 
             return shortened + "...";
         }
-function sliderChangeNew(id){
-  const maxValue = parseInt(document.getElementById('ranges-'+id).max);
-  const value = parseInt(document.getElementById('ranges-'+id).value);
-  var n = 0;
-  var a = [];
-  if (maxValue === 3) {
-    a = [0,47.7,96];
-    n = a[value - 1];
-  } else if (maxValue === 4) {
-    a = [0,32,65.4,99];
-    n = a[value - 1];
-  } else if (maxValue === 5) {
-    a = [0,24,48,74,95];
-    n = a[value - 1];
-  }
-  document.getElementById('thumb-'+id).style.left = n+'%';
-}    
-</script>
+        function sliderChangeNew(id) {
+            const maxValue = parseInt(document.getElementById('ranges-' + id).max);
+            const value = parseInt(document.getElementById('ranges-' + id).value);
+            var n = 0;
+            var a = [];
+            if (maxValue === 3) {
+                a = [0, 47.7, 96];
+                n = a[value - 1];
+            } else if (maxValue === 4) {
+                a = [0, 32, 65.4, 99];
+                n = a[value - 1];
+            } else if (maxValue === 5) {
+                a = [0, 24, 48, 74, 95];
+                n = a[value - 1];
+            }
+            document.getElementById('thumb-' + id).style.left = n + '%';
+        }    
+    </script>
 </body>
 
 </html>
